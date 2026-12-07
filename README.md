@@ -8,6 +8,8 @@ Official Homebrew Tap for [Tokenfield](https://github.com/Lysandrazyq/tokenfield
 brew install --cask lysandrazyq/tap/tokenfield
 ```
 
+> On Homebrew 7+, if prompted about an untrusted third-party tap, run `brew trust lysandrazyq/tap` once first.
+
 ## Upgrade
 
 ```bash

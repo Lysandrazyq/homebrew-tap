@@ -2,8 +2,7 @@ cask "tokenfield" do
   version "1.1.0"
   sha256 "c6853529641f261edfce65c0b21eb9aabf490bb426254906e82cebdff6dc8199"
 
-  url "https://github.com/Lysandrazyq/tokenfield/releases/download/v#{version}/Tokenfield-#{version}-macOS-arm64.dmg",
-      verified: "github.com/Lysandrazyq/tokenfield/"
+  url "https://github.com/Lysandrazyq/tokenfield/releases/download/v#{version}/Tokenfield-#{version}-macOS-arm64.dmg"
   name "Tokenfield"
   desc "Local-first menu bar companion for AI coding agents, 5h/7d quotas & GitHub cards"
   homepage "https://lysandrazyq.github.io/tokenfield/"
@@ -14,7 +13,7 @@ cask "tokenfield" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "额度终端.app"
 
