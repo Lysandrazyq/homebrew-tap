@@ -1,6 +1,6 @@
 cask "tokenfield" do
-  version "1.1.2beta1"
-  sha256 "b78b94edacba0e2391e48273c6f1421d88ea62d86e49325731ca514268ba0f14"
+  version "1.1.2beta2"
+  sha256 "b3bbe5629e75a6f9b1e781f058bf3e8ed2461c58515a921a27a79789ad5de40c"
 
   url "https://github.com/Lysandrazyq/tokenfield/releases/download/v#{version}/Tokenfield-#{version}-macOS-arm64.dmg"
   name "Tokenfield"
