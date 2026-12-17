@@ -1,19 +1,19 @@
-# Lysandra's Homebrew Tap
+# Elio's Homebrew Tap
 
 Official Homebrew Tap for [Tokenfield](https://github.com/Lysandrazyq/tokenfield) (Apple Silicon, macOS 14+).
 
 ## Install Tokenfield
 
 ```bash
-brew install --cask lysandrazyq/tap/tokenfield
+brew install --cask eliomoss/tap/tokenfield
 ```
 
-> On Homebrew 7+, if prompted about an untrusted third-party tap, run `brew trust lysandrazyq/tap` once first.
+> On Homebrew 7+, if prompted about an untrusted third-party tap, run `brew trust eliomoss/tap` once first.
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask lysandrazyq/tap/tokenfield
+brew upgrade --cask eliomoss/tap/tokenfield
 ```
 
 ## First-Launch Note
