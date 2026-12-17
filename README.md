@@ -1,6 +1,6 @@
 # Elio's Homebrew Tap
 
-Official Homebrew Tap for [Tokenfield](https://github.com/Lysandrazyq/tokenfield) (Apple Silicon, macOS 14+).
+Official Homebrew Tap for [Tokenfield](https://github.com/Eliomoss/tokenfield) (Apple Silicon, macOS 14+).
 
 ## Install Tokenfield
 
